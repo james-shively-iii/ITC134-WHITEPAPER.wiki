@@ -9,14 +9,13 @@ https://www.raspberrypi.org/
 
 https://www.reddit.com/r/raspberry_pi/
 
-History
-
+## History
 -learn programming
 
 -Raspberry 1-2-3
 
 
-Uses
+## Uses
 
 -Retropi-https://retropie.org.uk/ Emulator for older video game systems such as NES, SNES, Genesis, N64, Arcade games, GameBoy Advance
 
@@ -30,8 +29,7 @@ Uses
 
 -minecraft (and learn python)-https://www.raspberrypi.org/learning/getting-started-with-minecraft-pi/
 
-
-Future of technology
+## Future of technology
 
 #### Closure
 #### References (bibliography)
