@@ -7,6 +7,8 @@ History, uses, future of technology.
 #### Research
 https://www.raspberrypi.org/
 
+https://www.reddit.com/r/raspberry_pi/
+
 History
 
 -learn programming
