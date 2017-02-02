@@ -13,10 +13,15 @@ History
 
 Uses
 -Retropi-https://retropie.org.uk/ Emulator for older video game systems such as NES, SNES, Genesis, N64, Arcade games, GameBoy Advance
+
 -openELEC- http://openelec.tv/ Media Center to play video files, browse pictures, record TV Broadcast, Music Player
+
 -arcadepi- Emulator but put into an arcade cabinet (can actually be a part of retropi)
+
 -programming- The original purpose of Raspberrypi
+
 -emulating old desktop OS- http://lifehacker.com/five-retro-operating-systems-you-can-run-on-the-raspber-1618224502 Running older OS 
+
 -minecraft (and learn python)-https://www.raspberrypi.org/learning/getting-started-with-minecraft-pi/
 
 
