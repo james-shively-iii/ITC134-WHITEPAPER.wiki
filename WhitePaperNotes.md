@@ -23,7 +23,7 @@ https://www.reddit.com/r/raspberry_pi/
 
 -Essentially Upton, working in CS at Cambridge, noticed that many students didn't know what a computer really was or how it works so he developed the Raspberry Pi as a cheap and easy way to help students understand computers better. He thought that with it's cheap price people would be able to mess around and mess up with it and it wouldn't be that big of a deal. There's really not a lot more to say on this. He had an idea then made it happen.
 
-### Raspberry 1-2-3
+### The history of the Hardware and release dates
 
 -https://www.raspberrypi.org/about/
 
