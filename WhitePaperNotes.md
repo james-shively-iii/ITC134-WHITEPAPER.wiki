@@ -69,6 +69,8 @@ https://www.reddit.com/r/raspberry_pi/
 
 ## Future of technology
 
+-There's really not a lot about the future besides the Raspberry Pi getting better and faster while staying cheap. I believe people are going to keep coming up with things to do with the Pi but it doesn't really effect the tech that much. I'll have to do some more digging on this.
+
 #### Closure
 #### References (bibliography)
 ##### The document is a “user interface” to help people who will be reading it.
