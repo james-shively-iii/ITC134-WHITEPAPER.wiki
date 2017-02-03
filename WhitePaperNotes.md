@@ -10,9 +10,47 @@ https://www.raspberrypi.org/
 https://www.reddit.com/r/raspberry_pi/
 
 ## History
--learn programming
 
--Raspberry 1-2-3
+### Raspberry 1-2-3
+
+-https://www.raspberrypi.org/about/
+
+-https://en.wikipedia.org/wiki/Raspberry_Pi
+
+-https://en.wikipedia.org/wiki/Raspberry_Pi#Specifications
+
+-http://novadigitalmedia.com/history-raspberry-pi/
+
+-http://elinux.org/RPi_General_History
+
+-First gen released February 2012 (Raspberyy Pi 1 Model B), followed by Model A
+
+-2014 Raspbery Pi 1 Model B+, with improved A+ and B+ later in the year
+
+-Raspberry Pi Zero in April 2014
+
+-Raspberry Pi 2 (added more RAM) in February 2015
+
+-Raspberry Pi 3 Model B in February 2016 (latest model)
+
+-Raspian OS. A Debian-based Linux OS (there are other 3rd party OS like Ubuntu MATE)
+
+-In October 2012, the Raspberry Pi won T3's Innovation of the Year award http://www.t3.com/news/t3-gadget-awards-2012-award-winners
+-
+
+### learn programming
+
+-Developed by Eber Upton
+
+-https://www.theguardian.com/education/2012/jan/09/raspberry-pi-computer-revolutionise-computing-schools?newsfeed=true
+
+-https://en.wikipedia.org/wiki/Eben_Upton
+
+-http://novadigitalmedia.com/history-raspberry-pi/
+
+-Essentially Upton, working in CS at Cambridge, noticed that many students didn't know what a computer really was or how it works so he developed the Raspberry Pi as a cheap and easy way to help students understand computers better. He thought that with it's cheap price people would be able to mess around and mess up with it and it wouldn't be that big of a deal. There's really not a lot more to say on this. He had an idea then made it happen.
+
+
 
 
 ## Uses
@@ -21,13 +59,13 @@ https://www.reddit.com/r/raspberry_pi/
 
 -openELEC- http://openelec.tv/ Media Center to play video files, browse pictures, record TV Broadcast, Music Player
 
--arcadepi- Emulator but put into an arcade cabinet (can actually be a part of retropi)
+-arcadepi- http://www.retrobuiltgames.com/the-build-page/porta-pi-arcade-kit/ Emulator but put into an arcade cabinet (can actually be a part of retropi)
 
--programming- The original purpose of Raspberrypi
+-programming- https://www.raspberrypi.org/resources/learn/ The original purpose of Raspberrypi
 
--emulating old desktop OS- http://lifehacker.com/five-retro-operating-systems-you-can-run-on-the-raspber-1618224502 Running older OS 
+-emulating old desktop OS- http://lifehacker.com/five-retro-operating-systems-you-can-run-on-the-raspber-1618224502 Running older OS such as MS-DOS, ZX Spectrum, Commodore 64,Macintosh Plus
 
--minecraft (and learn python)-https://www.raspberrypi.org/learning/getting-started-with-minecraft-pi/
+-minecraft (and learn python)-https://www.raspberrypi.org/learning/getting-started-with-minecraft-pi/ It is basically the popular game Minecraft but one would have to use Python to build and control instead of traditional ways.
 
 ## Future of technology
 
