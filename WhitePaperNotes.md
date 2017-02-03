@@ -36,7 +36,7 @@ https://www.reddit.com/r/raspberry_pi/
 -Raspian OS. A Debian-based Linux OS (there are other 3rd party OS like Ubuntu MATE)
 
 -In October 2012, the Raspberry Pi won T3's Innovation of the Year award http://www.t3.com/news/t3-gadget-awards-2012-award-winners
--
+
 
 ### learn programming
 
