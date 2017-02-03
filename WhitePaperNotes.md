@@ -11,6 +11,18 @@ https://www.reddit.com/r/raspberry_pi/
 
 ## History
 
+### learn programming/the beginning 
+
+-Developed by Eber Upton
+
+-https://www.theguardian.com/education/2012/jan/09/raspberry-pi-computer-revolutionise-computing-schools?newsfeed=true
+
+-https://en.wikipedia.org/wiki/Eben_Upton
+
+-http://novadigitalmedia.com/history-raspberry-pi/
+
+-Essentially Upton, working in CS at Cambridge, noticed that many students didn't know what a computer really was or how it works so he developed the Raspberry Pi as a cheap and easy way to help students understand computers better. He thought that with it's cheap price people would be able to mess around and mess up with it and it wouldn't be that big of a deal. There's really not a lot more to say on this. He had an idea then made it happen.
+
 ### Raspberry 1-2-3
 
 -https://www.raspberrypi.org/about/
@@ -38,17 +50,6 @@ https://www.reddit.com/r/raspberry_pi/
 -In October 2012, the Raspberry Pi won T3's Innovation of the Year award http://www.t3.com/news/t3-gadget-awards-2012-award-winners
 
 
-### learn programming
-
--Developed by Eber Upton
-
--https://www.theguardian.com/education/2012/jan/09/raspberry-pi-computer-revolutionise-computing-schools?newsfeed=true
-
--https://en.wikipedia.org/wiki/Eben_Upton
-
--http://novadigitalmedia.com/history-raspberry-pi/
-
--Essentially Upton, working in CS at Cambridge, noticed that many students didn't know what a computer really was or how it works so he developed the Raspberry Pi as a cheap and easy way to help students understand computers better. He thought that with it's cheap price people would be able to mess around and mess up with it and it wouldn't be that big of a deal. There's really not a lot more to say on this. He had an idea then made it happen.
 
 
 
