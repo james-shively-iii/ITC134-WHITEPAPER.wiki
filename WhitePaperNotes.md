@@ -69,6 +69,11 @@ https://www.reddit.com/r/raspberry_pi/
 -minecraft (and learn python)-https://www.raspberrypi.org/learning/getting-started-with-minecraft-pi/ It is basically the popular game Minecraft but one would have to use Python to build and control instead of traditional ways.
 
 ## Future of technology
+#### I'm researching a little bit and posting the Raspberry Pi capabilities for the future.  I'm just quickly going through it, so if you can go over these a little more thoroughly and just give me a recap of things.  The quote that I provided below is from the site that follows it.  It isn't a paper about Raspberry Pi, but one on observational data of the environment and earth by crowdsourcing.  I think these kinds of things can be implemented in the future category because its the possibilities of Raspberry Pi and what it can be used for. 
+http://www.sciencedirect.com/science/article/pii/S0039914016307688
+http://www.ijitr.com/index.php/ojs/article/view/1224/pdf
+
+"At the same time, technically proficient citizens and hobbyists can use their development skills (using DIY kits such as Arduino [21], Raspberry Pi [22] or software analysis frameworks (Tableau [23] and Qlikview [24] provide excellent visual means for users to get an insight on their datasets)) in creating tools and solutions to sense their environments, analyse large scale data and so on." `http://www.mdpi.com/2072-4292/9/1/87/htm`
 
 -There's really not a lot about the future besides the Raspberry Pi getting better and faster while staying cheap. I believe people are going to keep coming up with things to do with the Pi but it doesn't really effect the tech that much. I'll have to do some more digging on this.
 
