@@ -83,6 +83,8 @@ This paper talks about smart objects, sensors, and actuators.  We don't actually
 
 #### Closure
 #### References (bibliography)
+***
+
 ##### The document is a “user interface” to help people who will be reading it.
 Your audience is someone with a decent understanding of how computers work, who has heard about your topic before but doesn't understand it in depth. Professional. No slang, only proper English. No opinions unless they are clearly called out as opinions of the author with supportive information provided. English term paper standards(No "I" or "you"). Clear sentences with information backing it up. 
 
