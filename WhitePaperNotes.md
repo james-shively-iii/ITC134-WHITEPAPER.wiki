@@ -81,6 +81,20 @@ This paper talks about smart objects, sensors, and actuators.  We don't actually
 
 -There's really not a lot about the future besides the Raspberry Pi getting better and faster while staying cheap. I believe people are going to keep coming up with things to do with the Pi but it doesn't really effect the tech that much. I'll have to do some more digging on this.
 
+Future of tech.
+Parallel computing
+https://en.wikipedia.org/wiki/Parallel_computing
+http://www.instructables.com/id/How-to-Make-a-Raspberry-Pi-SuperComputer/
+
+By linking together many raspberry pis you can create parallel computing to form a cluster “super computer” (this term is used lightly because it is in fact not a super computer but will be super compared to one Pi). It is helpful because it can take one large problem and break it down to many smaller ones and can be redundant, much like RAID in hard drives, meaning if one Pi goes out it can be replaced. It can be used to compile large amounts of code, cracking encryption, simulation and other things.
+
+Live Streaming on such things as drones
+https://hackaday.io/project/18860-youtube-drone-with-raspberry-pi-and-4glte-conn
+
+A decentralized internet that cannot be shut down by “middle men” to prevent censorship. Each part of the “internet” would be stored on a Pi and would require permissions to access. It would be an advantage over the regular internet because instead of communicating through something like Facebook (where Facebook owns the servers the messages are stored on) all the info would be stored on each individuals Pi and they would essentially be accessing each other’s.
+http://observer.com/2016/09/a-second-internet-coming-soon-courtesy-of-the-blockchain/
+
+
 #### Closure
 #### References (bibliography)
 ***
