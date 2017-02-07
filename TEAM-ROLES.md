@@ -1,3 +1,5 @@
+![TEAM DISCOVERY CHANNEL](http://i.imgur.com/3qVFyhh.gif)
+
 # JAMES SHIVELY
 ### Project Management
   `Making sure all items are completed on time, and no important pieces are missing`
