@@ -14,7 +14,7 @@
 ## INTRODUCTION
 Since the dawn of technology, it seems that computers have evolved and are constantly changing. Within that evolution, new and improved technologies keep erupting to lead the market of cutting edge computers, mobile phones, and many other devices. The industry is becoming so vast, that the possibilities seem to be limitless now. Continuing through this article, one will discover a new device on the market that is taking the industry by surprise from the specifications that this small, compact box has to offer.
 
-![raspberry pi](https://www.raspberrypi.org/wp-content/uploads/2015/08/raspberry-pi-logo.png)
+<img src="http://www.raspberrypi.org/wp-content/uploads/2015/08/raspberry-pi-logo.png" width="200px" height="250px" align= "right"/>
 
 ## THE HISTORY - HOW IT BEGAN
 In the beginning of Raspberry Pi, it was comprised of a group of trustees and the project co-founders and innovators Eben Upton, Rob Mullins, Jack Lang and Alan Mycroft. In 2006, this group was deeply concerned with the decline of computer science applicants and students, so, this group of individuals got the idea to build an efficient, but affordable, tiny computer to help students continue to pursue further into the IT academics. A few years later, this group began collaborating with Pete Lomas of Norcott Technologies and David Braben, the co-author of a micro game called _Elite_, and started the foundation called _The Raspberry Pi Foundation_, which was registered as a charity in May 2009 in Caldecote, Cambridgeshire, UK. 
