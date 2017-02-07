@@ -37,4 +37,4 @@ The Raspberry Pi, originally, was based off a micro-controller that the Atmel Co
 
 ## BIBLIOGRAPHY 
 <sup>(1)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi_Foundation - Raspberry Pi Foundation
-<sup>(2)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi#History
+<sup>(2)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi#History - History of Raspberry Pi
