@@ -22,7 +22,7 @@ In the beginning of Raspberry Pi, it was comprised of a group of trustees and th
 
 The Raspberry Pi, originally, was based off a micro-controller that the Atmel Corporation created in 1996 but was truly inspired by Acorn's BBC Micro. The goal in mind, for this product, was to inspire children to get involved into computers. The goal of the _Raspberry Pi Foundation_ was to provide two models priced at $25 and $35.<sub>(2)</sub> This paved the way for inexpensive computers for all to have access to.
 
-Based off the _Raspberry Pi_ website, their mission statement says this: **_We provide low-cost, high-performance computers that people use to learn, solve problems and have fun. We provide outreach and education to help more people access computing and digital making. We develop free resources to help people learn about computing and how to make things with computers, and train educators who can guide other people to learn._**<sub>(3)</sub>
+Based off the _Raspberry Pi_ website, their mission statement says this: **_"We provide low-cost, high-performance computers that people use to learn, solve problems and have fun. We provide outreach and education to help more people access computing and digital making. We develop free resources to help people learn about computing and how to make things with computers, and train educators who can guide other people to learn."_**<sub>(3)</sub>
 
 ***
 ## THE PRESENT - CURRENT USES
