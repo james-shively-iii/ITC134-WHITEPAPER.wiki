@@ -20,7 +20,9 @@ Since the dawn of technology, it seems that computers have evolved and are const
 
 In the beginning of Raspberry Pi, it was comprised of a group of trustees and the project co-founders and innovators Eben Upton, Rob Mullins, Jack Lang and Alan Mycroft. In 2006, this group was deeply concerned with the decline of computer science applicants and students, so, this group of individuals got the idea to build an efficient, but affordable, tiny computer to help students continue to pursue further into the IT academics. A few years later, this group began collaborating with Pete Lomas of Norcott Technologies and David Braben, the co-author of a micro game called _Elite_, and started the foundation called _The Raspberry Pi Foundation_, which was registered as a charity in May 2009 in Caldecote, Cambridgeshire, UK.<sub>(1)</sub>
 
-The Raspberry Pi, originally, was based off a micro-controller that the Atmel Corporation created in 1996 but was truly inspired by Acorn's BBC Micro. The goal in mind, for this product, was to inspire children to get involved into computers. The goal of the _Raspberry Pi Foundation_ was to provide two models priced at $25 and $35.<sub>(2)</sub>
+The Raspberry Pi, originally, was based off a micro-controller that the Atmel Corporation created in 1996 but was truly inspired by Acorn's BBC Micro. The goal in mind, for this product, was to inspire children to get involved into computers. The goal of the _Raspberry Pi Foundation_ was to provide two models priced at $25 and $35.<sub>(2)</sub> This paved the way for inexpensive computers for all to have access to.
+
+Based off the _Raspberry Pi_ website, their mission statement says this: **_We provide low-cost, high-performance computers that people use to learn, solve problems and have fun. We provide outreach and education to help more people access computing and digital making. We develop free resources to help people learn about computing and how to make things with computers, and train educators who can guide other people to learn._**<sub>(3)</sub>
 
 ***
 ## THE PRESENT - CURRENT USES
@@ -38,3 +40,4 @@ The Raspberry Pi, originally, was based off a micro-controller that the Atmel Co
 ## BIBLIOGRAPHY 
 <sup>(1)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi_Foundation - Raspberry Pi Foundation
 <sup>(2)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi#History - History of Raspberry Pi
+<sup>(3)</sup>https://www.raspberrypi.org/about/ - "About Us" Raspberry Pi organization website
