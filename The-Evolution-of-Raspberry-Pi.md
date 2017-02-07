@@ -20,6 +20,9 @@ Since the dawn of technology, it seems that computers have evolved and are const
 In the beginning of Raspberry Pi, it was comprised of a group of trustees and the project co-founders and innovators Eben Upton, Rob Mullins, Jack Lang and Alan Mycroft. In 2006, this group was deeply concerned with the decline of computer science applicants and students, so, this group of individuals got the idea to build an efficient, but affordable, tiny computer to help students continue to pursue further into the IT academics. A few years later, this group began collaborating with Pete Lomas of Norcott Technologies and David Braben, the co-author of a micro game called _Elite_, and started the foundation called _The Raspberry Pi Foundation_, which was registered as a charity in May 2009 in Caldecote, Cambridgeshire, UK. 
 
 ## THE PRESENT - CURRENT USES
+<img src="https://statics3.seeedstudio.com/product/308010014%201_05.jpg" width="180px" height="180px" align= "right"/>
+
+
 
 ## THE FUTURE - THE POSSIBILITY OF FUTURE TECHNOLOGY OF RASPBERRY PI
 
