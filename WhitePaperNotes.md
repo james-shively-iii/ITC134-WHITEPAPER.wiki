@@ -82,6 +82,7 @@ This paper talks about smart objects, sensors, and actuators.  We don't actually
 -There's really not a lot about the future besides the Raspberry Pi getting better and faster while staying cheap. I believe people are going to keep coming up with things to do with the Pi but it doesn't really effect the tech that much. I'll have to do some more digging on this.
 
 Future of tech.
+
 Parallel computing
 https://en.wikipedia.org/wiki/Parallel_computing
 http://www.instructables.com/id/How-to-Make-a-Raspberry-Pi-SuperComputer/
