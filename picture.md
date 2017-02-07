@@ -1,1 +1,0 @@
-![raspberry pi](https://www.raspberrypi.org/wp-content/uploads/2015/08/raspberry-pi-logo.png)
