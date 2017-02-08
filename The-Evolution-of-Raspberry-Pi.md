@@ -28,6 +28,8 @@ Now what about Raspberry Pi was all the hype? The answer behind that is the spec
 <a href="https://content.screencast.com/users/PapaSadoBrady/folders/Jing/media/fe39b061-56af-4d3e-86ae-7ff5c5b57e59/2017-02-07_2257.png"><img class="embeddedObject" src="https://content.screencast.com/users/PapaSadoBrady/folders/Jing/media/fe39b061-56af-4d3e-86ae-7ff5c5b57e59/2017-02-07_2257.png" width="1200" height="500" border="0" /></a>
 <a href="https://content.screencast.com/users/PapaSadoBrady/folders/Jing/media/c3869441-1376-48e9-814c-ce03871b6e71/2017-02-07_2257.png"><img class="embeddedObject" src="https://content.screencast.com/users/PapaSadoBrady/folders/Jing/media/c3869441-1376-48e9-814c-ce03871b6e71/2017-02-07_2257.png" width="1200" height="400" border="0" /></a>
 
+The specifications and capabilities of Raspberry Pi shows exactly the computing power that it contains.  Within the Raspberry Pi, it has the ability to do much more than most could have ever imagined. As the technology has advanced within the hardware, the product has paved the way for the user to gain a more creative use for it. Now, lets move forward to what users around the world are using Raspberry Pi for and the experiments that have provided a broader spectrum of its true capabilities.
+
 ***
 ## THE PRESENT - CURRENT USES
 <img src="http://rayhightower.com/assets/raspberry_pi_iphone.jpg" width="200px" height="200px" align= "right"/>
