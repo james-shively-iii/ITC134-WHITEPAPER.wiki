@@ -25,9 +25,8 @@ The Raspberry Pi, originally, was based off a micro-controller that the Atmel Co
 Based off the _Raspberry Pi_ website, their mission statement says this: **_"We provide low-cost, high-performance computers that people use to learn, solve problems and have fun. We provide outreach and education to help more people access computing and digital making. We develop free resources to help people learn about computing and how to make things with computers, and train educators who can guide other people to learn."_**<sub>(3)</sub> It seems that this foundation's focus has always been to provide more for less, meaning that they want to provide more computational power for a lower price than standardized computers that often costs within the hundreds of dollars.
 
 Now what about Raspberry Pi was all the hype? The answer behind that is the specifications that the hardware contains.  Although each model has the same goal in mind, each upgraded model has more powerful specs than the last. Here is a list of all the specifications for each model that has been released for the Raspberry Pi.<sub>(4)</sub>
-
-<img src="http://www.screencast.com/users/PapaSadoBrady/folders/Jing/media/fe39b061-56af-4d3e-86ae-7ff5c5b57e59"/>
-<img src="http://www.screencast.com/users/PapaSadoBrady/folders/Jing/media/c3869441-1376-48e9-814c-ce03871b6e71"/>
+<a href="https://content.screencast.com/users/PapaSadoBrady/folders/Jing/media/fe39b061-56af-4d3e-86ae-7ff5c5b57e59/2017-02-07_2257.png"><img class="embeddedObject" src="https://content.screencast.com/users/PapaSadoBrady/folders/Jing/media/fe39b061-56af-4d3e-86ae-7ff5c5b57e59/2017-02-07_2257.png" width="1200" height="500" border="0" /></a>
+<a href="https://content.screencast.com/users/PapaSadoBrady/folders/Jing/media/c3869441-1376-48e9-814c-ce03871b6e71/2017-02-07_2257.png"><img class="embeddedObject" src="https://content.screencast.com/users/PapaSadoBrady/folders/Jing/media/c3869441-1376-48e9-814c-ce03871b6e71/2017-02-07_2257.png" width="1200" height="400" border="0" /></a>
 
 ***
 ## THE PRESENT - CURRENT USES
