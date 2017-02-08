@@ -26,8 +26,8 @@ Based off the _Raspberry Pi_ website, their mission statement says this: **_"We 
 
 Now what about Raspberry Pi was all the hype? The answer behind that is the specifications that the hardware contains.  Although each model has the same goal in mind, each upgraded model has more powerful specs than the last. Here is a list of all the specifications for each model that has been released for the Raspberry Pi.<sub>(4)</sub>
 
-![Specs1](https://drive.google.com/file/d/0B18_3Ly8VTjYUEoxcWt4dlRCVzQ/view?usp=sharing)
-![Specs2](https://drive.google.com/file/d/0B18_3Ly8VTjYYnhkMjNwbXpuSUk/view?usp=sharing)
+<img src="https://drive.google.com/file/d/0B18_3Ly8VTjYUEoxcWt4dlRCVzQ/view?usp=sharing"/>
+<img src="https://drive.google.com/file/d/0B18_3Ly8VTjYYnhkMjNwbXpuSUk/view?usp=sharing"/>
 
 ***
 ## THE PRESENT - CURRENT USES
