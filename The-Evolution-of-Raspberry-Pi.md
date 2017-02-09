@@ -33,7 +33,13 @@ The specifications and capabilities of Raspberry Pi shows exactly the computing 
 ***
 ## THE PRESENT - CURRENT USES
 <img src="http://rayhightower.com/assets/raspberry_pi_iphone.jpg" width="200px" height="200px" align= "right"/>
-The Raspberry Pi has many different uses and one could find a whole array of uses for this product.  So, what can it be used for?  Currently, many users use it for retro operating systems and gaming, new gaming (such as Minecraft and Quake 3), and data collection. It is primarily used for gaming, but lets dig into the operating system aspects of Raspberry Pi.  The top five retro operating systems that Raspberry Pi supports and mostly used for is; MS-DOS, ZX Spectrum, Commodore 64, Macintosh Plus, and MSX.<sub>(5)</sub> Raspberry Pi is powerful enough to support newer operating systems, such as Android, Debian, and Slackware, but not all models support these operating systems, based off a forum discussion on stackechange.com.<sub>(6)</sub>
+The Raspberry Pi has many different uses and one could find a whole array of uses for this product.  So, what can it be used for?  Currently, many users use it for retro operating systems and gaming, new gaming (such as Minecraft and Quake 3), and data collection. It is primarily used for gaming, but lets dig into the operating system aspects of Raspberry Pi. 
+
+The top five retro operating systems that Raspberry Pi supports and mostly used for is; MS-DOS, ZX Spectrum, Commodore 64, Macintosh Plus, and MSX.<sub>(5)</sub> Raspberry Pi is powerful enough to support newer operating systems, such as Android, Debian, and Slackware, but not all models support these operating systems, based off a forum discussion on stackechange.com.<sub>(6)</sub> There are many websites that have listings of the "best operating systems for Raspberry Pi" and it seems that most are based off of opinions, trial and errors, and user experimentation. It seems to depend on what the user's needs are before the user actually purchase a Raspberry Pi.  Purchasing one model may not support the needs that the user has for the device, so essentially, the user would have to research which model would be compatible for the use they are seeking.
+
+In today's day and age, the gaming industry is a multi-billion dollar industry that has players, young and old, wanting technology that is compatible for heavy emulation.  Raspberry Pi provides exactly that for gamers of all generations. Raspberry Pi supports a wide variety of games, ranging from retro and vintage to newer simulation, quest, and role playing games. The Raspberry Pi forums on the raspberrypi.org website, users have posted a complete list of video games that this device supports.<sub>(7)</sub> Gaming has paved the way for technology to truly flourish.  Gaming isn't the only reason technology has advanced the way it has, but it surely has had an imprint on technology. Even though there isn't one topic over an other that has benefited technology, gaming has definitely had its impact to help technology push further. 
+
+Although gaming has had an impact on technology, nothing has furthered technology more than the STEM industries.  Science, Technology, Engineering, and Mathematics have truly created the highest forms of advancements for technology to flourish.  So, what exactly does that mean for Raspberry Pi?  Well, there has been many people around the world that have used 
 
 
 
@@ -56,3 +62,5 @@ The Raspberry Pi has many different uses and one could find a whole array of use
 <sup>(5)</sup>http://lifehacker.com/five-retro-operating-systems-you-can-run-on-the-raspber-1618224502 - Five retro operating systems that Raspberry Pi supports
 
 <sup>(6)</sup>http://raspberrypi.stackexchange.com/questions/534/definitive-list-of-operating-systems - A definitive list of supported operating systems for Raspberry Pi
+
+<sup>(7)</sup>https://www.raspberrypi.org/forums/viewtopic.php?t=51794 - A complete list of working games for Raspberry Pi
