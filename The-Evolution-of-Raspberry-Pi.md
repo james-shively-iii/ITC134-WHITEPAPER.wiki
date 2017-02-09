@@ -39,7 +39,7 @@ The top five retro operating systems that Raspberry Pi supports and mostly used 
 
 In today's day and age, the gaming industry is a multi-billion dollar industry that has players, young and old, wanting technology that is compatible for heavy emulation.  Raspberry Pi provides exactly that for gamers of all generations. Raspberry Pi supports a wide variety of games, ranging from retro and vintage to newer simulation, quest, and role playing games. The Raspberry Pi forums on the raspberrypi.org website, users have posted a complete list of video games that this device supports.<sub>(7)</sub> Gaming has paved the way for technology to truly flourish.  Gaming isn't the only reason technology has advanced the way it has, but it surely has had an imprint on technology. Even though there isn't one topic over an other that has benefited technology, gaming has definitely had its impact to help technology push further. 
 
-Although gaming has had an impact on technology, nothing has furthered technology more than the STEM industries.  Science, Technology, Engineering, and Mathematics have truly created the highest forms of advancements for technology to flourish.  So, what exactly does that mean for Raspberry Pi?  Well, there has been many people around the world that have used 
+Although gaming has had an impact on technology, nothing has furthered technology more than the STEM industries.  Science, Technology, Engineering, and Mathematics have truly created the highest forms of advancements for technology to flourish.  So, what exactly does that mean for Raspberry Pi?  Well, there has been many people around the world that have used Raspberry Pi for collecting data for environmental, medical, and scientific reasons. Using sensors to collect the data, Raspberry Pi has the capabilities in storing cryptic data. Based off a paper about Secure Health Sensors, they are using bio-medical sensors to collect private data for legitimate users, such as doctors and nurses, and share sensitive data to ensure secure communication by encrypting sensor data.<sub>(8)</sub>
 
 
 
@@ -64,3 +64,5 @@ Although gaming has had an impact on technology, nothing has furthered technolog
 <sup>(6)</sup>http://raspberrypi.stackexchange.com/questions/534/definitive-list-of-operating-systems - A definitive list of supported operating systems for Raspberry Pi
 
 <sup>(7)</sup>https://www.raspberrypi.org/forums/viewtopic.php?t=51794 - A complete list of working games for Raspberry Pi
+
+<sup>(8)</sup>http://link.springer.com/chapter/10.1007/978-981-10-1627-1_47 - ABE Based Raspberry Pi Secure Health Sensor
