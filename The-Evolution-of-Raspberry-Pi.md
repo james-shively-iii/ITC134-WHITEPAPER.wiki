@@ -46,8 +46,13 @@ The Raspberry Pi has many different uses and one could find a whole array of use
 
 ## BIBLIOGRAPHY 
 <sup>(1)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi_Foundation - Raspberry Pi Foundation
+
 <sup>(2)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi#History - History of Raspberry Pi
+
 <sup>(3)</sup>https://www.raspberrypi.org/about/ - "About Us" Raspberry Pi organization website
+
 <sup>(4)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi#Specifications - Specifications for Raspberry
+
 <sup>(5)</sup>http://lifehacker.com/five-retro-operating-systems-you-can-run-on-the-raspber-1618224502 - Five retro operating systems that Raspberry Pi supports
+
 <sup>(6)</sup>http://raspberrypi.stackexchange.com/questions/534/definitive-list-of-operating-systems - A definitive list of supported operating systems for Raspberry Pi
