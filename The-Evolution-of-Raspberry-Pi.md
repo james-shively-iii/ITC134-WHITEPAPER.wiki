@@ -33,6 +33,7 @@ The specifications and capabilities of Raspberry Pi shows exactly the computing 
 ***
 ## THE PRESENT - CURRENT USES
 <img src="http://rayhightower.com/assets/raspberry_pi_iphone.jpg" width="200px" height="200px" align= "right"/>
+The Raspberry Pi has many different uses and one could find a whole array of uses for this product.  So, what can it be used for?  Currently, many users use it for retro operating systems and gaming, new gaming (such as Minecraft and Quake 3), and data collection. It is primarily used for gaming, but lets dig into the operating system aspects of Raspberry Pi.  The top five retro operating systems that Raspberry Pi supports and mostly used for is; MS-DOS, ZX Spectrum, Commodore 64, Macintosh Plus, and MSX.<sub>(5)</sub> Raspberry Pi is powerful enough to support newer operating systems, such as Android, Debian, and Slackware, but not all models support these operating systems, based off a forum discussion on stackechange.com.<sub>(6)</sub>
 
 
 
@@ -47,4 +48,6 @@ The specifications and capabilities of Raspberry Pi shows exactly the computing 
 <sup>(1)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi_Foundation - Raspberry Pi Foundation
 <sup>(2)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi#History - History of Raspberry Pi
 <sup>(3)</sup>https://www.raspberrypi.org/about/ - "About Us" Raspberry Pi organization website
-<sup>(4)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi#Specifications - Specifications for Raspberry 
+<sup>(4)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi#Specifications - Specifications for Raspberry
+<sup>(5)</sup>http://lifehacker.com/five-retro-operating-systems-you-can-run-on-the-raspber-1618224502 - Five retro operating systems that Raspberry Pi supports
+<sup>(6)</sup>http://raspberrypi.stackexchange.com/questions/534/definitive-list-of-operating-systems - A definitive list of supported operating systems for Raspberry Pi
