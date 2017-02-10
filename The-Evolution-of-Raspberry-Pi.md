@@ -39,7 +39,7 @@ The top five retro operating systems that Raspberry Pi supports and mostly used 
 
 In today's day and age, the gaming industry is a multi-billion dollar industry that has players, young and old, wanting technology that is compatible for heavy emulation.  Raspberry Pi provides exactly that for gamers of all generations. Raspberry Pi supports a wide variety of games, ranging from retro and vintage to newer simulation, quest, and role playing games. The Raspberry Pi forums on the raspberrypi.org website, users have posted a complete list of video games that this device supports.<sub>(7)</sub> Gaming has paved the way for technology to truly flourish.  Gaming isn't the only reason technology has advanced the way it has, but it surely has had an imprint on technology. Even though there isn't one topic over an other that has benefited technology, gaming has definitely had its impact to help technology push further. 
 
-Although gaming has had an impact on technology, nothing has furthered technology more than the STEM industries.  Science, Technology, Engineering, and Mathematics have truly created the highest forms of advancements for technology to flourish.  So, what exactly does that mean for Raspberry Pi?  Well, there has been many people around the world that have used Raspberry Pi for collecting data for environmental, medical, and scientific reasons. Using sensors to collect data, Raspberry Pi has the capabilities in storing cryptic data. Based off a paper about Secure Health Sensors, they are using bio-medical sensors to collect private data for legitimate users, such as doctors and nurses, and share sensitive data to ensure secure communication by encrypting sensor data.<sub>(8)</sub> 
+Although gaming has had an impact on technology, nothing has furthered technology more than the STEM industries.  Science, Technology, Engineering, and Mathematics have truly created the highest forms of advancements for technology to flourish.  So, what exactly does that mean for Raspberry Pi?  Well, there has been many people around the world that have used Raspberry Pi for collecting data for environmental, medical, and scientific reasons. Using sensors to collect data, Raspberry Pi has the capabilities in storing cryptic data. Based off a paper about Secure Health Sensors, they are using bio-medical sensors to collect private data for legitimate users, such as doctors and nurses, and sharing sensitive data to ensure secure communication by encrypting sensor data.<sub>(8)</sub> 
 
 Another interesting aspect that users have used Raspberry Pi for was the electronic nose that detects fruit ripening. _Concrete Jungle_ a volunteer-run, fruit and nut distribution organization, based in Atlanta, GA, started as a team that goes around, collects neglected fruit, and delivers it to various shelters and food banks.  Their goal in mind is to create Pi-powered node that can detect when various fruit becomes ripe; given that most harvests vary between seasons.<sub>(9)</sub> _Concrete Jungle's_ electronic nose is still in the testing phase and hasn't fully become a functioning idea, but this raise a very curious question: **What is in store for the future of Raspberry Pi?**
 
@@ -72,15 +72,15 @@ Another interesting use that will be coming in the future is using Raspberry Pi 
 
 <sup>(4)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi#Specifications - Wikipedia on the Specifications for Raspberry
 
-<sup>(5)</sup>http://lifehacker.com/five-retro-operating-systems-you-can-run-on-the-raspber-1618224502 - Five retro operating systems that Raspberry Pi supports
+<sup>(5)</sup>http://lifehacker.com/five-retro-operating-systems-you-can-run-on-the-raspber-1618224502 - Thorin Klosowski (8/08/14 10:00am); Five retro operating systems that Raspberry Pi supports 
 
-<sup>(6)</sup>http://raspberrypi.stackexchange.com/questions/534/definitive-list-of-operating-systems - A definitive list of supported operating systems for Raspberry Pi
+<sup>(6)</sup>http://raspberrypi.stackexchange.com/questions/534/definitive-list-of-operating-systems - Forum discussion; A definitive list of supported operating systems for Raspberry Pi
 
-<sup>(7)</sup>https://www.raspberrypi.org/forums/viewtopic.php?t=51794 - A complete list of working games for Raspberry Pi
+<sup>(7)</sup>https://www.raspberrypi.org/forums/viewtopic.php?t=51794 - Forum discussion (Sun. Aug 04, 2013 4:07 pm); A complete list of working games for Raspberry Pi
 
-<sup>(8)</sup>http://link.springer.com/chapter/10.1007/978-981-10-1627-1_47 - ABE Based Raspberry Pi Secure Health Sensor
+<sup>(8)</sup>http://link.springer.com/chapter/10.1007/978-981-10-1627-1_47 - Abstract by Divyashikha Sethia, Suraj Singh, Vaibhav Singhal; ABE Based Raspberry Pi Secure Health Sensor
 
-<sup>(9)</sup>https://www.raspberrypi.org/blog/electronic-nose-detect-fruit-ripening/ - Concrete Jungle creates electronic nose to detect fruit ripening
+<sup>(9)</sup>https://www.raspberrypi.org/blog/electronic-nose-detect-fruit-ripening/ - Article by Alex Bate (1st Feb 2017 at 1:21 pm); Concrete Jungle creates electronic nose to detect fruit ripening
 
 <sup>(10)</sup>http://www.sciencedirect.com/science/article/pii/S0039914016307688 - Philipp Stadlera, Andreas H. Farnleitnerc, and Matthias Zessner; Development and evaluation of a self-cleaning custom-built auto sampler controlled by a low-cost RaspberryPi microcomputer for online enzymatic activity measurements
 
