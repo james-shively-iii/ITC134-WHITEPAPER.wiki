@@ -48,13 +48,18 @@ Another interesting aspect that users have used Raspberry Pi for was the electro
 
 
 
-## THE FUTURE - THE POSSIBILITY OF FUTURE TECHNOLOGY OF RASPBERRY PI
+***
+## THE FUTURE - THE POSSIBILITY OF FUTURE USES OF THE RASPBERRY PI TECHNOLOGY
 <img src="https://blog.adafruit.com/wp-content/uploads/2012/06/raspberrypicomputer.png" width="180px" height="180px" align= "right"/>
+There has been amazing advancements in technology and every year, it seems to only get better.  Within screen resolution to portability, all technology seems to break boundaries with the latest and greatest models. Raspberry Pi has proven to follow that same "intelligent design" of technology.  Looking back at the specifications of each model, one can see that every model that has came after the last has proven to be more powerful.  Even through an educated guess, one can only imagine how much better it can get. In the present uses section, one discovered all possible uses currently, but **What truly is in store for Raspberry Pi?** Through observations and studying, time will only tell.  There are currently testing being done with the electronic nose, developed by _Concrete Jungle_, but what other things are being evaluated and tested with Raspberry Pi? Another white paper wrote by Philipp Stadlera, Andreas H. Farnleitnerc, and Matthias Zessner explains that **_"RaspberryPi can be used by operators to substantially improve established measuring systems via effective sampling devices. Furthermore, the results of this study highlight the importance of adequate sample pretreatment for the quality of on-site measurements."_**<sub>(10)</sub> This paper talks about testing water samples in commercial facilities. 
 
+
+***
 ## IN CONCLUSION <img src="https://statics3.seeedstudio.com/product/308010014%201_05.jpg" width="180px" height="180px" align= "right"/>
 
 
 
+***
 ## BIBLIOGRAPHY 
 <sup>(1)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi_Foundation - Raspberry Pi Foundation
 
@@ -73,3 +78,5 @@ Another interesting aspect that users have used Raspberry Pi for was the electro
 <sup>(8)</sup>http://link.springer.com/chapter/10.1007/978-981-10-1627-1_47 - ABE Based Raspberry Pi Secure Health Sensor
 
 <sup>(9)</sup>https://www.raspberrypi.org/blog/electronic-nose-detect-fruit-ripening/ - Concrete Jungle creates electronic nose to detect fruit ripening
+
+<sup>(10)</sup>http://www.sciencedirect.com/science/article/pii/S0039914016307688 - Philipp Stadlera, Andreas H. Farnleitnerc, and Matthias Zessner; Development and evaluation of a self-cleaning custom-built auto sampler controlled by a low-cost RaspberryPi microcomputer for online enzymatic activity measurements
