@@ -64,13 +64,13 @@ Another interesting use that will be coming in the future is using Raspberry Pi 
 
 ***
 ## BIBLIOGRAPHY 
-<sup>(1)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi_Foundation - Raspberry Pi Foundation
+<sup>(1)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi_Foundation - Wikipedia on the Raspberry Pi Foundation
 
-<sup>(2)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi#History - History of Raspberry Pi
+<sup>(2)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi#History - Wikipedia on the History of Raspberry Pi
 
-<sup>(3)</sup>https://www.raspberrypi.org/about/ - "About Us" Raspberry Pi organization website
+<sup>(3)</sup>https://www.raspberrypi.org/about/ - "About Us" on the Raspberry Pi organization website
 
-<sup>(4)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi#Specifications - Specifications for Raspberry
+<sup>(4)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi#Specifications - Wikipedia on the Specifications for Raspberry
 
 <sup>(5)</sup>http://lifehacker.com/five-retro-operating-systems-you-can-run-on-the-raspber-1618224502 - Five retro operating systems that Raspberry Pi supports
 
