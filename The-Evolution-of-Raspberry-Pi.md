@@ -11,8 +11,11 @@
 ***
 ## ABSTRACT
 
+
+***
+
 ## INTRODUCTION <img src="http://www.raspberrypi.org/wp-content/uploads/2015/08/raspberry-pi-logo.png" width="200px" height="250px" align= "right"/>
-Since the dawn of technology, it seems that computers have evolved and are constantly changing. Within that evolution, new and improved technologies keep erupting to lead the market of cutting edge computers, mobile phones, and many other devices. The industry is becoming so vast, that the possibilities seem to be limitless now. Continuing through this article, one will discover a new device on the market that is taking the industry by surprise from the specifications that this small, compact box has to offer.
+Since the dawn of technology, it seems that computers have evolved and are constantly changing. Within that evolution, new and improved technologies keep erupting to lead the market of cutting-edge computers, mobile phones, and many other devices. The industry is becoming so vast, that the possibilities seem to be limitless now. Continuing through this article, one will discover a new device on the market that is taking the industry by surprise from the specifications that this small, compact box has to offer.
 
 ***
 
@@ -31,6 +34,7 @@ Now what about Raspberry Pi was all the hype? The answer behind that is the spec
 The specifications and capabilities of Raspberry Pi shows exactly the computing power that it contains.  Within the Raspberry Pi, it has the ability to do much more than most could have ever imagined. As the technology has advanced within the hardware, the product has paved the way for the user to gain a more creative use for it. Now, lets move forward to what users around the world are using Raspberry Pi for and the experiments that have provided a broader spectrum of its true capabilities.
 
 ***
+
 ## THE PRESENT - CURRENT USES
 <img src="http://rayhightower.com/assets/raspberry_pi_iphone.jpg" width="200px" height="200px" align= "right"/>
 The Raspberry Pi has many different uses and one could find a whole array of uses for this product.  So, what can it be used for?  Currently, many users use it for retro operating systems and gaming, new gaming (such as Minecraft and Quake 3), and data collection. It is primarily used for gaming, but lets dig into the operating system aspects of Raspberry Pi. 
@@ -46,23 +50,21 @@ Another interesting aspect that users have used Raspberry Pi for was the electro
 <img class="embeddedObject" src="https://content.screencast.com/users/PapaSadoBrady/folders/Jing/media/f3f64fc2-4e04-4aca-815e-c53666518dcf/2017-02-09_1516.png" width="400"  align="center" />
 <img src="https://www.raspberrypi.org/wp-content/uploads/2017/02/4730041481261282734.jpg" width="200px" align="center"/>
 
-
-
 ***
+
 ## THE FUTURE - THE POSSIBILITY OF FUTURE USES OF THE RASPBERRY PI TECHNOLOGY
 <img src="https://blog.adafruit.com/wp-content/uploads/2012/06/raspberrypicomputer.png" width="180px" height="180px" align= "right"/>
 There has been amazing advancements in technology and every year, it seems to only get better.  Within screen resolution to portability, all technology seems to break boundaries with the latest and greatest models. Raspberry Pi has proven to follow that same "intelligent design" of technology.  Looking back at the specifications of each model, one can see that every model that has came after the last has proven to be more powerful.  Even through an educated guess, one can only imagine how much better it can get. In the present uses section, one discovered all possible uses currently, but **What truly is in store for Raspberry Pi?** Through observations and studying, time will only tell.  There are currently testing being done with the electronic nose, developed by _Concrete Jungle_, but what other things are being evaluated and tested with Raspberry Pi? Another white paper wrote by Philipp Stadlera, Andreas H. Farnleitnerc, and Matthias Zessner explains that **_"RaspberryPi can be used by operators to substantially improve established measuring systems via effective sampling devices. Furthermore, the results of this study highlight the importance of adequate sample pretreatment for the quality of on-site measurements."_**<sub>(10)</sub> This paper talks about testing water samples in commercial facilities. 
 
-Another interesting use that will be coming in the future is using Raspberry Pi for automation with home appliances. Based off a white paper wrote by G.M. Kiran Kumar & Suresh Palaka, **_"The house automation is playing a significant role during these modern days. Manipulating the kitchen appliances if we are abroad is completed using Email that we want merely a system with web connection or perhaps a cell phone that has internet facility. The significant home automation system may also send the response while switching off or on particular appliance. The look objective would be to build a smart handheld remote control and monitoring with embedded Server. The aim of a minimal-cost, simple to use, and scalable solution for web-enabled measurement and control systems is possible. The purpose of the work would be to implement a house automation system through Email according to Raspberry Pi board. To satisfy the purpose of the thesis the next objectives are transported out. Comprehend the architecture of Raspberry Pi board. Discover the python language. Develop python code to interface kitchen appliances to Raspberry Pi board. Test the machine for acceptable operation."_**<sub>(11)</sub>
-
-
+Another interesting use that will be coming in the future is using Raspberry Pi for automation with home appliances. Based off a white paper wrote by G.M. Kiran Kumar & Suresh Palaka, **_"The house automation is playing a significant role during these modern days. Manipulating the kitchen appliances if we are abroad is completed using Email that we want merely a system with web connection or perhaps a cell phone that has internet facility. The significant home automation system may also send the response while switching off or on particular appliance. The look objective would be to build a smart handheld remote control and monitoring with embedded Server. The aim of a minimal-cost, simple to use, and scalable solution for web-enabled measurement and control systems is possible. The purpose of the work would be to implement a house automation system through Email according to Raspberry Pi board. To satisfy the purpose of the thesis the next objectives are transported out. Comprehend the architecture of Raspberry Pi board. Discover the python language. Develop python code to interface kitchen appliances to Raspberry Pi board. Test the machine for acceptable operation."_**<sub>(11)</sub> Within those two papers, one can see the capabilities and possibilities that Raspberry Pi offers and where the future is headed for it. 
 
 ***
+
 ## IN CONCLUSION <img src="https://statics3.seeedstudio.com/product/308010014%201_05.jpg" width="180px" height="180px" align= "right"/>
-
-
+In the completion and closure of this paper, one can only grasp the magnitude of the uses of Raspberry Pi. The tech industry's limitless boundaries, that pushes cutting-edge technology to millions of users, has provided this device that has limitless boundaries in itself. Virtually inexpensive with uses that seem to have a never-ending horizon provides users with an experience that has an immense and unfathomable advantage in anything any individual needs Raspberry Pi for. If this compact device has the ability of unimaginable uses, one could only imagine the ability of multiple Raspberry Pi's have together. Imagining the power of one Raspberry Pi's potential in data collection and science experimentation, it may pave the way for the effectiveness and efficiency to facilitate an extensive amount of multiple Raspberry Pis powered together.
 
 ***
+
 ## BIBLIOGRAPHY 
 <sup>(1)</sup>https://en.wikipedia.org/wiki/Raspberry_Pi_Foundation - Wikipedia on the Raspberry Pi Foundation
 
