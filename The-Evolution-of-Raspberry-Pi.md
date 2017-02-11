@@ -11,7 +11,7 @@
 ***
 ## ABSTRACT
 
-Raspberry Pi is a cheap credit card sized computer that can be used for most tasks that a full sized computer can be used for. This paper presents the history of the Raspberry Pi, the past and present of the technical specifications, some of the current uses, and the possible future of the technology.
+Raspberry Pi is a cheap credit card sized computer that can be used for various tasks and projects, many that a full sized computer can be used for. This paper presents the history of the Raspberry Pi, the past and present of the technical specifications, some of the current uses, and the possible future of the technology.
 ***
 
 ## INTRODUCTION <img src="http://www.raspberrypi.org/wp-content/uploads/2015/08/raspberry-pi-logo.png" width="200px" height="250px" align= "right"/>
