@@ -68,6 +68,8 @@ https://www.reddit.com/r/raspberry_pi/
 
 -minecraft (and learn python)-https://www.raspberrypi.org/learning/getting-started-with-minecraft-pi/ It is basically the popular game Minecraft but one would have to use Python to build and control instead of traditional ways.
 
+-Medical -https://www.cooking-hacks.com/documentation/tutorials/ehealth-biometric-sensor-platform-arduino-raspberry-pi-medical/ e-Health Sensor Platform V2.0 for Arduino and Raspberry Pi [Biometric / Medical Applications]
+
 ## Future of technology
 #### I'm researching a little bit and posting the Raspberry Pi capabilities for the future.  I'm just quickly going through it, so if you can go over these a little more thoroughly and just give me a recap of things.  The quote that I provided below is from the site that follows it.  It isn't a paper about Raspberry Pi, but one on observational data of the environment and earth by crowdsourcing.  I think these kinds of things can be implemented in the future category because its the possibilities of Raspberry Pi and what it can be used for. 
 http://www.sciencedirect.com/science/article/pii/S0039914016307688
